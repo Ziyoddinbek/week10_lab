@@ -1,0 +1,9 @@
+Payroll Report
+==============
+Employee: Mirma Sharipov | ID: 250186 | Monthly Salary: $6000.00
+Employee: Abdu Madaminov | ID: 25xxxx | Monthly Salary: $1600.00
+Employee: Matzon | ID: 25xxxxx | Monthly Salary: $2500.00
+Employee: Asad Taxirov | ID: 25xxxx | Invalid salary data
+Employee: Shahzod Erkinov | ID: 25xxxx | Monthly Salary: $2700.00
+
+Total valid monthly payroll: $12800.00
